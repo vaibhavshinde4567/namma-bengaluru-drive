@@ -5,6 +5,10 @@
 </p>
 
 <p align="center">
+  <a href="https://namma-drive-bengaluru-3d.ai.studio/"><strong>🚀 Play the Live Demo</strong></a>
+</p>
+
+<p align="center">
   An immersive browser-based 3D driving and exploration experience inspired by Bengaluru.
 </p>
 
@@ -16,6 +20,10 @@
 </p>
 
 > **Project note:** The environment is a fictional, Bengaluru-inspired game world. It is not a 1:1 digital twin, an official city map, or a source of authoritative real-world traffic information.
+
+## Live Demo
+
+**[Play Namma Bengaluru 3D Drive](https://namma-drive-bengaluru-3d.ai.studio/)**
 
 ## Overview
 
@@ -285,7 +293,7 @@ Windows PowerShell:
 
 ```powershell
 $env:PORT = "3001"
-pm run dev
+npm run dev
 ```
 
 ### Web dependencies fail to install or build
@@ -349,7 +357,7 @@ Do not include API keys, private credentials, or unlicensed assets in pull reque
 
 ## License
 
-No license file is currently included. Until the repository owner explicitly adds a license, the project should be considered **all rights reserved**. GitHub visibility does not grant permission to reuse or redistribute the project.
+No license file is currently included. Until the repository owner explicitly adds a license, the project should be considered **all rights reserved**. GitHub visibility does not grant permission to reuse, copy, modify, distribute, or commercially exploit the project.
 
 ## Disclaimer
 

@@ -1,0 +1,13 @@
+      {/* Top Bar: Bespoke SVG Bengaluru Signboard Lockup + Coin / Utility Strip */}
+      <div className="flex items-start justify-between gap-4">
+        <div className="pointer-events-auto flex items-start gap-2">
+          <div
+            className="rounded-2xl border-2 border-yellow-400/90 px-4 py-3 shadow-2xl"
+            style={{ backgroundColor: 'rgba(15, 46, 28, 0.92)' }}
+          >
+            <svg
+              viewBox="0 0 380 76"
+              className="w-64 sm:w-80 h-auto"
+              role="img"
+              aria-label="Namma Driving Bengaluru 3D"
+            >
